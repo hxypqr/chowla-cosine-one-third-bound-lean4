@@ -1,0 +1,106 @@
+Chowla cosine sums | Reproduction record
+Lean 4.32.1, Mathlib v4.32.1, Windows x86-64
+The first log starts with an empty project build directory and cached dependencies.
+The second adds the symmetric character-sum corollary and checks the final source tree.
+All commands exited successfully.
+
+$ lake build
+✔ [3623/3686] Built Chowla.Basic (9.0s)
+✔ [3624/3686] Built Chowla.Average (11s)
+✔ [3625/3686] Built Chowla.Parametric (12s)
+✔ [3626/3686] Built Chowla.Sharp.Defs (12s)
+✔ [3627/3686] Built Chowla.Weighted.Basic (12s)
+✔ [3628/3686] Built Chowla.Weighted.BellmanDefs (12s)
+✔ [3629/3686] Built Chowla.Heat (12s)
+✔ [3630/3686] Built Chowla.Positivity (12s)
+✔ [3631/3686] Built Chowla.Simpson (12s)
+✔ [3632/3686] Built Chowla.AverageSymmetry (9.0s)
+✔ [3633/3686] Built Chowla.Test (10s)
+✔ [3634/3686] Built Chowla.Orthogonality (10s)
+✔ [3635/3686] Built Chowla.Sharp.BellmanContinuous (11s)
+✔ [3636/3686] Built Chowla.Weighted.Positivity (11s)
+✔ [3637/3686] Built Chowla.Weighted.BellmanContinuous (11s)
+✔ [3638/3686] Built Chowla.Weighted.BellmanScalar (11s)
+✔ [3639/3686] Built Chowla.Sharp.Scalar (12s)
+✔ [3640/3686] Built Chowla.Weighted.Heat (11s)
+✔ [3641/3686] Built Chowla.DiagonalFlux (12s)
+✔ [3642/3686] Built Chowla.Cutoff (12s)
+✔ [3643/3686] Built Chowla.Modal (12s)
+✔ [3644/3686] Built Chowla.Fourier (12s)
+✔ [3645/3686] Built Chowla.Square (12s)
+✔ [3646/3686] Built Chowla.Sharp.BellmanDeriv (12s)
+✔ [3647/3686] Built Chowla.Weighted.BellmanDeriv (12s)
+✔ [3648/3686] Built Chowla.Weighted.Fourier (13s)
+✔ [3649/3686] Built Chowla.Sharp.BellmanEnergy (12s)
+✔ [3650/3686] Built Chowla.Weighted.BellmanEnergy (12s)
+✔ [3651/3686] Built Chowla.DiagonalSpace (12s)
+✔ [3652/3686] Built Chowla.Weighted.DiagonalSpace (12s)
+✔ [3653/3686] Built Chowla.Weighted.Cutoff (13s)
+✔ [3654/3686] Built Chowla.DiagonalSpatial (13s)
+✔ [3655/3686] Built Chowla.Weighted.DiagonalSpatial (13s)
+✔ [3656/3686] Built Chowla.Weighted.DiagonalEnergy (10s)
+✔ [3657/3686] Built Chowla.DiagonalEnergy (10s)
+✔ [3658/3686] Built Chowla.Lifetime (10s)
+✔ [3659/3686] Built Chowla.Weighted.BellmanFlux (10s)
+✔ [3660/3686] Built Chowla.Sharp.BellmanFlux (10s)
+✔ [3661/3686] Built Chowla.Weighted.Square (11s)
+✔ [3662/3686] Built Chowla.Weighted.BellmanSpectrum (10s)
+✔ [3663/3686] Built Chowla.Weighted.Lifetime (10s)
+✔ [3664/3686] Built Chowla.Weighted.Diagonal (9.3s)
+✔ [3665/3686] Built Chowla.Diagonal (9.5s)
+✔ [3666/3686] Built Chowla.Balance (10s)
+✔ [3667/3686] Built Chowla.Sharp.Bellman (10s)
+✔ [3668/3686] Built Chowla.Weighted.BellmanBounds (10s)
+✔ [3669/3686] Built Chowla.Weighted.Balance (11s)
+✔ [3670/3686] Built Chowla.Sharp.Balance (11s)
+✔ [3671/3686] Built Chowla.Weighted.DiagonalIntegral (10s)
+✔ [3672/3686] Built Chowla.Weighted.Bellman (10s)
+✔ [3673/3686] Built Chowla.Sharp.Bounds (10s)
+✔ [3674/3686] Built Chowla.Main (11s)
+✔ [3675/3686] Built Chowla.Weighted.Gap (10s)
+✔ [3676/3686] Built Chowla.Weighted.DiagonalLimit (10s)
+✔ [3677/3686] Built Chowla.Circle (9.5s)
+✔ [3678/3686] Built Chowla.Sharp.Main (10s)
+✔ [3679/3686] Built Chowla.Weighted.Main (9.8s)
+✔ [3680/3686] Built Chowla.Weighted.Defect (10s)
+✔ [3681/3686] Built Chowla.Integer (9.1s)
+✔ [3682/3686] Built Chowla.Statements (9.2s)
+✔ [3683/3686] Built Chowla.Weighted.Normalized (9.5s)
+✔ [3684/3686] Built Chowla.Weighted.Circle (8.8s)
+✔ [3685/3686] Built Chowla (8.6s)
+Build completed successfully (3686 jobs).
+
+$ .\Verify.ps1 -Jobs 6
+Lean (version 4.32.1, x86_64-w64-windows-gnu, commit f054605aea4b840552cca2e725580bffd1e1b704, Release)
+✔ [3685/3687] Built Chowla.Symmetric (8.2s)
+✔ [3686/3687] Built Chowla (7.7s)
+Build completed successfully (3687 jobs).
+'Chowla.chowla_one_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.chowla_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.three_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.shift_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.chowla_cosine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.chowla_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.chowla_interval_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.chowla_integer_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.symmetric_exponential_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.Weighted.diagonal_integral_of_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.Weighted.dt_bellmanEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.Weighted.ruzsa_cosine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.Weighted.ruzsa_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.Weighted.ruzsa_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.Weighted.ruzsa_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.Weighted.ruzsa_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.Sharp.ruzsa_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.Sharp.ruzsa_four_percent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 64 modules and 716 distinct declarations, including 635 theorem declarations (generated declarations included).
+All axiom dependencies belong to [propext, Classical.choice, Quot.sound].
+Replaying 716 logical declarations from 64 modules, excluding 0 generated helpers.
+Kernel replay into mathlib succeeded, including all 10 required endpoints.
+Chowla.chowla_one_third (N : ℕ) (hN : 1 ≤ N) (A : Finset ℕ) (ha : 0 ∉ A) (hcard : A.card = N) :
+  ∃ x ∈ Set.Ico 0 1,
+    (∀ (y : ℝ), ∑ a ∈ A, Real.cos (2 * Real.pi * ↑a * x) ≤ ∑ a ∈ A, Real.cos (2 * Real.pi * ↑a * y)) ∧
+      ↑N ^ (1 / 3) / 16 ≤ -∑ a ∈ A, Real.cos (2 * Real.pi * ↑a * x)
+'Chowla.chowla_one_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chowla.chowla_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
