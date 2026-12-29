@@ -1,6 +1,6 @@
-# A cube-root bound for Chowla's cosine problem
+# Chowla's cosine problem: a lower bound with exponent 1/3
 
-Lean 4 formalization of the minimum estimate in Xiyu Hu's manuscript *A cube-root bound for Chowla's cosine problem*.
+Lean 4 formalization of the minimum estimate in Xiyu Hu's manuscript *A cube-root bound for Chowla's cosine problem*. The proof establishes the exponent $1/3$ and leaves the optimal exponent open.
 
 For every nonempty set $A$ of $N$ distinct positive integers, the project proves
 
